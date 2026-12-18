@@ -1,7 +1,7 @@
 ---
 title: "2026 Frontier League Scouting Reports"
 excerpt: "A full season of advance scouting: 172 hitter, bullpen and individual pitcher reports built on 15 Frontier League teams during the 2026 season, organized by team."
-tools: "TrackMan · R"
+tools: "TrackMan · R · 643 Scouting"
 header:
   teaser: /assets/images/scouting-teaser.png
 ---
