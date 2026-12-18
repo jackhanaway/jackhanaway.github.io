@@ -1,0 +1,927 @@
+# Generated from Jack's 2026 Frontier League scouting report PDFs.
+teams:
+  - slug: brockton-rox
+    name: "Brockton Rox"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/brockton-rox/hitters-lineup-scouting-report.pdf
+        title: "Lineup Scouting Report"
+        date: null
+        pages: 12
+    staff:
+      - file: /assets/scouting-reports/brockton-rox/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 3
+    pitchers:
+      - file: /assets/scouting-reports/brockton-rox/zach-eldred-2026-06-23.pdf
+        number: "8"
+        name: "Zach Eldred"
+        date: 2026-06-23
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/mike-esposito-2026-06-01.pdf
+        number: "4"
+        name: "Mike Esposito"
+        date: 2026-06-01
+        pages: 2
+      - file: /assets/scouting-reports/brockton-rox/jimmy-gilleran-2026-06-01.pdf
+        number: "10"
+        name: "Jimmy Gilleran"
+        date: 2026-06-01
+        pages: 2
+      - file: /assets/scouting-reports/brockton-rox/jimmy-gilleran-2026-06-24.pdf
+        number: "10"
+        name: "Jimmy Gilleran"
+        date: 2026-06-24
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/jimmy-gilleran-2026-08-14.pdf
+        number: "10"
+        name: "Jimmy Gilleran"
+        date: 2026-08-14
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/eli-majick-2026-06-06.pdf
+        number: "25"
+        name: "Eli Majick"
+        date: 2026-06-06
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/eli-majick-2026-06-25.pdf
+        number: "25"
+        name: "Eli Majick"
+        date: 2026-06-25
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/matthew-rivera-2026-06-28.pdf
+        number: null
+        name: "Matthew Rivera"
+        date: 2026-06-28
+        pages: 2
+      - file: /assets/scouting-reports/brockton-rox/matthew-rivera-2026-08-16.pdf
+        number: "4"
+        name: "Matthew Rivera"
+        date: 2026-08-16
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/dillon-ryan-2026-09-05.pdf
+        number: "26"
+        name: "Dillon Ryan"
+        date: 2026-09-05
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/tyler-thornton-2026-06-01.pdf
+        number: "36"
+        name: "Tyler Thornton"
+        date: 2026-06-01
+        pages: 2
+      - file: /assets/scouting-reports/brockton-rox/tyler-thornton-2026-06-26.pdf
+        number: "36"
+        name: "Tyler Thornton"
+        date: 2026-06-26
+        pages: 3
+      - file: /assets/scouting-reports/brockton-rox/pierce-williams-2026-06-04.pdf
+        number: "24"
+        name: "Pierce Williams"
+        date: 2026-06-04
+        pages: 2
+      - file: /assets/scouting-reports/brockton-rox/pierce-williams-2026-06-27.pdf
+        number: "24"
+        name: "Pierce Williams"
+        date: 2026-06-27
+        pages: 3
+  - slug: down-east-bird-dawgs
+    name: "Down East Bird Dawgs"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/down-east-bird-dawgs/hitters-key-hitters-notes.pdf
+        title: "Key Hitters Notes"
+        date: null
+        pages: 9
+    staff:
+      - file: /assets/scouting-reports/down-east-bird-dawgs/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 7
+    pitchers:
+      - file: /assets/scouting-reports/down-east-bird-dawgs/axel-andueza-2026-08-22.pdf
+        number: "10"
+        name: "Axel Andueza"
+        date: 2026-08-22
+        pages: 3
+      - file: /assets/scouting-reports/down-east-bird-dawgs/drew-henderson-2026-08-23.pdf
+        number: "14"
+        name: "Drew Henderson"
+        date: 2026-08-23
+        pages: 3
+      - file: /assets/scouting-reports/down-east-bird-dawgs/rolando-heredia-bustos-2026-08-21.pdf
+        number: "9"
+        name: "Rolando Heredia-Bustos"
+        date: 2026-08-21
+        pages: 3
+      - file: /assets/scouting-reports/down-east-bird-dawgs/spencer-johnston-2026-08-19.pdf
+        number: "26"
+        name: "Spencer Johnston"
+        date: 2026-08-19
+        pages: 3
+      - file: /assets/scouting-reports/down-east-bird-dawgs/jace-miner-2026-08-20.pdf
+        number: "28"
+        name: "Jace Miner"
+        date: 2026-08-20
+        pages: 3
+  - slug: evansville-otters
+    name: "Evansville Otters"
+    featured: true
+    hitters:
+      - file: /assets/scouting-reports/evansville-otters/hitters-championship-series-lineup-report.pdf
+        title: "Championship Series Lineup Report"
+        date: null
+        pages: 12
+    staff:
+      - file: /assets/scouting-reports/evansville-otters/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 9
+    pitchers:
+      - file: /assets/scouting-reports/evansville-otters/joan-gonzalez-2026-09-04.pdf
+        number: "45"
+        name: "Joan Gonzalez"
+        date: 2026-09-04
+        pages: 2
+      - file: /assets/scouting-reports/evansville-otters/colby-morse-2026-09-02.pdf
+        number: "1"
+        name: "Colby Morse"
+        date: 2026-09-02
+        pages: 3
+      - file: /assets/scouting-reports/evansville-otters/garret-simpson-2026-09-05.pdf
+        number: "34"
+        name: "Garret Simpson"
+        date: 2026-09-05
+        pages: 3
+      - file: /assets/scouting-reports/evansville-otters/landon-willeman-2026-09-01.pdf
+        number: "23"
+        name: "Landon Willeman"
+        date: 2026-09-01
+        pages: 3
+      - file: /assets/scouting-reports/evansville-otters/ryan-wiltse-2026-09-03.pdf
+        number: "13"
+        name: "Ryan Wiltse"
+        date: 2026-09-03
+        pages: 3
+  - slug: florence-yalls
+    name: "Florence Y'alls"
+    featured: false
+    hitters: []
+    staff: []
+    pitchers:
+      - file: /assets/scouting-reports/florence-yalls/liam-alpern-2026-05-23.pdf
+        number: "23"
+        name: "Liam Alpern"
+        date: 2026-05-23
+        pages: 3
+      - file: /assets/scouting-reports/florence-yalls/blake-donnan-2026-05-23.pdf
+        number: "15"
+        name: "Blake Donnan"
+        date: 2026-05-23
+        pages: 2
+      - file: /assets/scouting-reports/florence-yalls/carter-hines-2026-05-23.pdf
+        number: "22"
+        name: "Carter Hines"
+        date: 2026-05-23
+        pages: 3
+      - file: /assets/scouting-reports/florence-yalls/chase-hopewell-2026-05-23.pdf
+        number: "7"
+        name: "Chase Hopewell"
+        date: 2026-05-23
+        pages: 2
+      - file: /assets/scouting-reports/florence-yalls/eddie-kaftan-2026-05-23.pdf
+        number: "88"
+        name: "Eddie Kaftan"
+        date: 2026-05-23
+        pages: 2
+      - file: /assets/scouting-reports/florence-yalls/aidan-mcevoy-2026-05-23.pdf
+        number: "10"
+        name: "Aidan McEvoy"
+        date: 2026-05-23
+        pages: 2
+      - file: /assets/scouting-reports/florence-yalls/jonaiker-villalobos-2026-05-24.pdf
+        number: "20"
+        name: "Jonaiker Villalobos"
+        date: 2026-05-24
+        pages: 3
+      - file: /assets/scouting-reports/florence-yalls/zac-westcott-2026-05-22.pdf
+        number: "1"
+        name: "Zac Westcott"
+        date: 2026-05-22
+        pages: 3
+      - file: /assets/scouting-reports/florence-yalls/max-whitesell-2026-05-23.pdf
+        number: "44"
+        name: "Max Whitesell"
+        date: 2026-05-23
+        pages: 2
+  - slug: joliet-slammers
+    name: "Joliet Slammers"
+    featured: false
+    hitters: []
+    staff:
+      - file: /assets/scouting-reports/joliet-slammers/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 9
+    pitchers:
+      - file: /assets/scouting-reports/joliet-slammers/ryan-daly-2026-08-29.pdf
+        number: "23"
+        name: "Ryan Daly"
+        date: 2026-08-29
+        pages: 3
+      - file: /assets/scouting-reports/joliet-slammers/eric-turner-2026-08-28.pdf
+        number: "6"
+        name: "Eric Turner"
+        date: 2026-08-28
+        pages: 3
+      - file: /assets/scouting-reports/joliet-slammers/ben-vitas-2026-08-30.pdf
+        number: "28"
+        name: "Ben Vitas"
+        date: 2026-08-30
+        pages: 3
+  - slug: lake-erie-crushers
+    name: "Lake Erie Crushers"
+    featured: false
+    hitters: []
+    staff:
+      - file: /assets/scouting-reports/lake-erie-crushers/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 7
+    pitchers:
+      - file: /assets/scouting-reports/lake-erie-crushers/alex-garbrick-2026-08-07.pdf
+        number: "6"
+        name: "Alex Garbrick"
+        date: 2026-08-07
+        pages: 3
+      - file: /assets/scouting-reports/lake-erie-crushers/justin-mays-2026-08-08.pdf
+        number: "12"
+        name: "Justin Mays"
+        date: 2026-08-08
+        pages: 3
+      - file: /assets/scouting-reports/lake-erie-crushers/fraynel-nova-2026-08-09.pdf
+        number: "27"
+        name: "Fraynel Nova"
+        date: 2026-08-09
+        pages: 3
+  - slug: new-jersey-jackals
+    name: "New Jersey Jackals"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/new-jersey-jackals/hitters-key-hitters-notes-ops-800.pdf
+        title: "Key Hitters Notes (OPS > .800)"
+        date: null
+        pages: 9
+    staff:
+      - file: /assets/scouting-reports/new-jersey-jackals/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 6
+    pitchers:
+      - file: /assets/scouting-reports/new-jersey-jackals/malik-binns-2026-06-23.pdf
+        number: "33"
+        name: "Malik Binns"
+        date: 2026-06-23
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/caleb-debban-2026-07-02.pdf
+        number: "12"
+        name: "Caleb Debban"
+        date: 2026-07-02
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/dosie-drakeford-2026-05-15.pdf
+        number: "23"
+        name: "Dosie Drakeford"
+        date: 2026-05-15
+        pages: 2
+      - file: /assets/scouting-reports/new-jersey-jackals/billy-duby-2026-05-15.pdf
+        number: "45"
+        name: "Billy Duby"
+        date: 2026-05-15
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/billy-duby-2026-07-02.pdf
+        number: "45"
+        name: "Billy Duby"
+        date: 2026-07-02
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/sonny-fauci-2026-05-15.pdf
+        number: "31"
+        name: "Sonny Fauci"
+        date: 2026-05-15
+        pages: 2
+      - file: /assets/scouting-reports/new-jersey-jackals/sonny-fauci-2026-07-04.pdf
+        number: "31"
+        name: "Sonny Fauci"
+        date: 2026-07-04
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/sean-hard-2026-08-04.pdf
+        number: "32"
+        name: "Sean Hard"
+        date: 2026-08-04
+        pages: 2
+      - file: /assets/scouting-reports/new-jersey-jackals/jordy-luciano-2026-05-17.pdf
+        number: "44"
+        name: "Jordy Luciano"
+        date: 2026-05-17
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/connor-maryniak-2026-06-25.pdf
+        number: "10"
+        name: "Connor Maryniak"
+        date: 2026-06-25
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/connor-maryniak-2026-07-01.pdf
+        number: "10"
+        name: "Connor Maryniak"
+        date: 2026-07-01
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/agnel-miranda-2026-05-15.pdf
+        number: "32"
+        name: "Agnel Miranda"
+        date: 2026-05-15
+        pages: 2
+      - file: /assets/scouting-reports/new-jersey-jackals/joe-joe-rodriguez-2026-05-15.pdf
+        number: "11"
+        name: "Joe Joe Rodriguez"
+        date: 2026-05-15
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/elio-serrano-2026-06-30.pdf
+        number: "37"
+        name: "Elio Serrano"
+        date: 2026-06-30
+        pages: 3
+      - file: /assets/scouting-reports/new-jersey-jackals/ryan-steinhauer-2026-05-16.pdf
+        number: "29"
+        name: "Ryan Steinhauer"
+        date: 2026-05-16
+        pages: 2
+      - file: /assets/scouting-reports/new-jersey-jackals/ryan-velasquez-2026-08-12.pdf
+        number: "33"
+        name: "Ryan Velasquez"
+        date: 2026-08-12
+        pages: 2
+  - slug: new-york-boulders
+    name: "New York Boulders"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/new-york-boulders/hitters-lineup-scouting-report-2026-06-16.pdf
+        title: "Lineup Scouting Report"
+        date: 2026-06-16
+        pages: 10
+    staff:
+      - file: /assets/scouting-reports/new-york-boulders/pitching-staff-notes-2026-07-07.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: 2026-07-07
+        pages: 4
+    pitchers:
+      - file: /assets/scouting-reports/new-york-boulders/alex-barker-2026-06-05.pdf
+        number: "34"
+        name: "Alex Barker"
+        date: 2026-06-05
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/alex-barker-2026-06-18.pdf
+        number: "34"
+        name: "Alex Barker"
+        date: 2026-06-18
+        pages: 2
+      - file: /assets/scouting-reports/new-york-boulders/emmett-bice-2026-06-17.pdf
+        number: "23"
+        name: "Emmett Bice"
+        date: 2026-06-17
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/garrett-cooper-2026-06-06.pdf
+        number: "3"
+        name: "Garrett Cooper"
+        date: 2026-06-06
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/garrett-cooper-2026-07-11.pdf
+        number: "8"
+        name: "Garrett Cooper"
+        date: 2026-07-11
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/wesley-culley-2026-06-07.pdf
+        number: "38"
+        name: "Wesley Culley"
+        date: 2026-06-07
+        pages: 2
+      - file: /assets/scouting-reports/new-york-boulders/connor-godwin-2026-06-07.pdf
+        number: "33"
+        name: "Connor Godwin"
+        date: 2026-06-07
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/isaac-rohde-2026-06-16.pdf
+        number: "1"
+        name: "Isaac Rohde"
+        date: 2026-06-16
+        pages: 2
+      - file: /assets/scouting-reports/new-york-boulders/isaac-rohde-2026-07-07.pdf
+        number: "1"
+        name: "Isaac Rohde"
+        date: 2026-07-07
+        pages: 3
+      - file: /assets/scouting-reports/new-york-boulders/jordan-savi-on-2026-07-09.pdf
+        number: "32"
+        name: "Jordan Saviñon"
+        date: 2026-07-09
+        pages: 2
+  - slug: ottawa-titans
+    name: "Ottawa Titans"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/ottawa-titans/hitters-key-hitters-notes-ops-700.pdf
+        title: "Key Hitters Notes (OPS > .700)"
+        date: null
+        pages: 7
+    staff:
+      - file: /assets/scouting-reports/ottawa-titans/pitching-staff-notes-2026-09-01.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: 2026-09-01
+        pages: 10
+    pitchers:
+      - file: /assets/scouting-reports/ottawa-titans/brett-garcia-2026-05-27.pdf
+        number: "34"
+        name: "Brett Garcia"
+        date: 2026-05-27
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/evan-grills-2026-07-17.pdf
+        number: "43"
+        name: "Evan Grills"
+        date: 2026-07-17
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/ky-hampton-2026-08-09.pdf
+        number: "9"
+        name: "Ky Hampton"
+        date: 2026-08-09
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/kaleb-hill-2026-05-26.pdf
+        number: "41"
+        name: "Kaleb Hill"
+        date: 2026-05-26
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/kaleb-hill-2026-07-18.pdf
+        number: "41"
+        name: "Kaleb Hill"
+        date: 2026-07-18
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/caiden-johnson-2026-05-31.pdf
+        number: "30"
+        name: "Caiden Johnson"
+        date: 2026-05-31
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/max-martzolf-2026-05-27.pdf
+        number: "45"
+        name: "Max Martzolf"
+        date: 2026-05-27
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/dwayne-matos-2026-05-27.pdf
+        number: "4"
+        name: "Dwayne Matos"
+        date: 2026-05-27
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/kevin-miranda-2026-05-29.pdf
+        number: "14"
+        name: "Kevin Miranda"
+        date: 2026-05-29
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/yohanse-morel-2026-05-27.pdf
+        number: "40"
+        name: "Yohanse Morel"
+        date: 2026-05-27
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/michael-o-hanlon-2026-05-26.pdf
+        number: "32"
+        name: "Michael O'Hanlon"
+        date: 2026-05-26
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/eric-pardinho-2026-06-13.pdf
+        number: "35"
+        name: "Eric Pardinho"
+        date: 2026-06-13
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/eric-pardinho-2026-07-19.pdf
+        number: "35"
+        name: "Eric Pardinho"
+        date: 2026-07-19
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/dominic-puccetti-2026-05-28.pdf
+        number: "43"
+        name: "Dominic Puccetti"
+        date: 2026-05-28
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/dominic-puccetti-2026-08-08.pdf
+        number: "32"
+        name: "Dominic Puccetti"
+        date: 2026-08-08
+        pages: 3
+      - file: /assets/scouting-reports/ottawa-titans/ted-stuka-2026-05-27.pdf
+        number: "38"
+        name: "Ted Stuka"
+        date: 2026-05-27
+        pages: 2
+      - file: /assets/scouting-reports/ottawa-titans/heitor-tokar-2026-05-27.pdf
+        number: "36"
+        name: "Heitor Tokar"
+        date: 2026-05-27
+        pages: 2
+  - slug: quebec-capitales
+    name: "Québec Capitales"
+    featured: false
+    hitters: []
+    staff:
+      - file: /assets/scouting-reports/quebec-capitales/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 4
+    pitchers:
+      - file: /assets/scouting-reports/quebec-capitales/braeden-allemann-2026-05-12.pdf
+        number: "55"
+        name: "Braeden Allemann"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/braeden-allemann-2026-07-12.pdf
+        number: "55"
+        name: "Braeden Allemann"
+        date: 2026-07-12
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/emile-boies-2026-05-12.pdf
+        number: "41"
+        name: "Emile Boies"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/nelvin-correa-2026-08-01.pdf
+        number: "32"
+        name: "Nelvin Correa"
+        date: 2026-08-01
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/jack-eisenbarger-2026-07-11.pdf
+        number: "29"
+        name: "Jack Eisenbarger"
+        date: 2026-07-11
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/conner-floyd-2026-05-12.pdf
+        number: "47"
+        name: "Conner Floyd"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/harley-gollert-2026-05-12.pdf
+        number: "2"
+        name: "Harley Gollert"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/cooper-morgan-2026-05-13.pdf
+        number: "39"
+        name: "Cooper Morgan"
+        date: 2026-05-13
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/jacob-morin-2026-05-12.pdf
+        number: "4"
+        name: "Jacob Morin"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/yuto-nakata-2026-05-12.pdf
+        number: "35"
+        name: "Yuto Nakata"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/yuto-nakata-2026-07-10.pdf
+        number: "35"
+        name: "Yuto Nakata"
+        date: 2026-07-10
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/rafael-perdomo-2026-07-25.pdf
+        number: "51"
+        name: "Rafael Perdomo"
+        date: 2026-07-25
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/masatoshi-sakurai-2026-05-14.pdf
+        number: "43"
+        name: "Masatoshi Sakurai"
+        date: 2026-05-14
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/masatoshi-sakurai-2026-07-28.pdf
+        number: "43"
+        name: "Masatoshi Sakurai"
+        date: 2026-07-28
+        pages: 3
+      - file: /assets/scouting-reports/quebec-capitales/adam-shoemaker-2026-05-12.pdf
+        number: "44"
+        name: "Adam Shoemaker"
+        date: 2026-05-12
+        pages: 2
+      - file: /assets/scouting-reports/quebec-capitales/ian-villers-2026-05-12.pdf
+        number: "26"
+        name: "Ian Villers"
+        date: 2026-05-12
+        pages: 2
+  - slug: schaumburg-boomers
+    name: "Schaumburg Boomers"
+    featured: false
+    hitters: []
+    staff: []
+    pitchers:
+      - file: /assets/scouting-reports/schaumburg-boomers/jacob-bell-2026-05-19.pdf
+        number: "18"
+        name: "Jacob Bell"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/wyatt-cameron-2026-05-19.pdf
+        number: "8"
+        name: "Wyatt Cameron"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/aaron-glickstein-2026-05-19.pdf
+        number: "33"
+        name: "Aaron Glickstein"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/kyle-moore-2026-05-19.pdf
+        number: "23"
+        name: "Kyle Moore"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/buddie-pindel-2026-05-20.pdf
+        number: "9"
+        name: "Buddie Pindel"
+        date: 2026-05-20
+        pages: 3
+      - file: /assets/scouting-reports/schaumburg-boomers/caleb-riedel-2026-05-19.pdf
+        number: "28"
+        name: "Caleb Riedel"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/derek-salata-2026-05-21.pdf
+        number: "34"
+        name: "Derek Salata"
+        date: 2026-05-21
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/tanner-shears-2026-05-19.pdf
+        number: "30"
+        name: "Tanner Shears"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/ross-thompson-2026-05-19.pdf
+        number: "19"
+        name: "Ross Thompson"
+        date: 2026-05-19
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/holland-townes-2026-05-21.pdf
+        number: "29"
+        name: "Holland Townes"
+        date: 2026-05-21
+        pages: 2
+      - file: /assets/scouting-reports/schaumburg-boomers/dallas-woolfolk-2026-05-19.pdf
+        number: "25"
+        name: "Dallas Woolfolk"
+        date: 2026-05-19
+        pages: 2
+  - slug: sussex-county-miners
+    name: "Sussex County Miners"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/sussex-county-miners/hitters-lineup-notes.pdf
+        title: "Lineup Notes"
+        date: null
+        pages: 24
+      - file: /assets/scouting-reports/sussex-county-miners/hitters-lineup-scouting-report.pdf
+        title: "Lineup Scouting Report"
+        date: null
+        pages: 10
+    staff:
+      - file: /assets/scouting-reports/sussex-county-miners/pitching-staff-notes-2026-08-25.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: 2026-08-25
+        pages: 7
+    pitchers:
+      - file: /assets/scouting-reports/sussex-county-miners/jackson-balzan-2026-06-10.pdf
+        number: "15"
+        name: "Jackson Balzan"
+        date: 2026-06-10
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/jackson-balzan-2026-06-21.pdf
+        number: "15"
+        name: "Jackson Balzan"
+        date: 2026-06-21
+        pages: 2
+      - file: /assets/scouting-reports/sussex-county-miners/kellen-brothers-2026-06-12.pdf
+        number: "23"
+        name: "Kellen Brothers"
+        date: 2026-06-12
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/jacob-casson-2026-08-26.pdf
+        number: "26"
+        name: "Jacob Casson"
+        date: 2026-08-26
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/dalton-fowler-2026-05-09.pdf
+        number: "36"
+        name: "Dalton Fowler"
+        date: 2026-05-09
+        pages: 2
+      - file: /assets/scouting-reports/sussex-county-miners/tristan-harley-2026-08-27.pdf
+        number: "19"
+        name: "Tristan Harley"
+        date: 2026-08-27
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/rob-hensey-2026-06-13.pdf
+        number: "14"
+        name: "Rob Hensey"
+        date: 2026-06-13
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/rob-hensey-2026-06-19.pdf
+        number: "14"
+        name: "Rob Hensey"
+        date: 2026-06-19
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/miles-langhorne-2026-05-09.pdf
+        number: "26"
+        name: "Miles Langhorne"
+        date: 2026-05-09
+        pages: 2
+      - file: /assets/scouting-reports/sussex-county-miners/billy-parsons-2026-05-09.pdf
+        number: "11"
+        name: "Billy Parsons"
+        date: 2026-05-09
+        pages: 2
+      - file: /assets/scouting-reports/sussex-county-miners/billy-parsons-2026-06-20.pdf
+        number: "11"
+        name: "Billy Parsons"
+        date: 2026-06-20
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/blake-purnell-2026-05-10.pdf
+        number: "8"
+        name: "Blake Purnell"
+        date: 2026-05-10
+        pages: 2
+      - file: /assets/scouting-reports/sussex-county-miners/jorden-sesar-2026-06-11.pdf
+        number: "32"
+        name: "Jorden Sesar"
+        date: 2026-06-11
+        pages: 3
+      - file: /assets/scouting-reports/sussex-county-miners/justin-silva-2026-05-09.pdf
+        number: "39"
+        name: "Justin Silva"
+        date: 2026-05-09
+        pages: 1
+  - slug: tri-city-valleycats
+    name: "Tri-City ValleyCats"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/tri-city-valleycats/hitters-lineup-scouting-report-2026-09-15.pdf
+        title: "Lineup Scouting Report"
+        date: 2026-09-15
+        pages: 9
+      - file: /assets/scouting-reports/tri-city-valleycats/hitters-key-hitters-notes.pdf
+        title: "Key Hitters Notes"
+        date: null
+        pages: 6
+    staff:
+      - file: /assets/scouting-reports/tri-city-valleycats/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 11
+    pitchers:
+      - file: /assets/scouting-reports/tri-city-valleycats/wes-albert-2026-06-11.pdf
+        number: "22"
+        name: "Wes Albert"
+        date: 2026-06-11
+        pages: 2
+      - file: /assets/scouting-reports/tri-city-valleycats/andrew-armstrong-2026-08-25.pdf
+        number: "7"
+        name: "Andrew Armstrong"
+        date: 2026-08-25
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/gabriel-barrett-2026-08-15.pdf
+        number: "23"
+        name: "Gabriel Barrett"
+        date: 2026-08-15
+        pages: 2
+      - file: /assets/scouting-reports/tri-city-valleycats/adam-brouwer-2026-08-26.pdf
+        number: "10"
+        name: "Adam Brouwer"
+        date: 2026-08-26
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/luke-delongchamp-2026-07-07.pdf
+        number: "29"
+        name: "Luke Delongchamp"
+        date: 2026-07-07
+        pages: 2
+      - file: /assets/scouting-reports/tri-city-valleycats/austin-dill-2026-06-10.pdf
+        number: "21"
+        name: "Austin Dill"
+        date: 2026-06-10
+        pages: 2
+      - file: /assets/scouting-reports/tri-city-valleycats/austin-dill-2026-08-14.pdf
+        number: "21"
+        name: "Austin Dill"
+        date: 2026-08-14
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/noah-estrella-2026-07-29.pdf
+        number: "19"
+        name: "Noah Estrella"
+        date: 2026-07-29
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/chad-gartland-2026-07-31.pdf
+        number: "44"
+        name: "Chad Gartland"
+        date: 2026-07-31
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/lucas-gordillo-2026-07-09.pdf
+        number: "40"
+        name: "Lucas Gordillo"
+        date: 2026-07-09
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/quinn-hocom-2026-07-28.pdf
+        number: "37"
+        name: "Quinn Hocom"
+        date: 2026-07-28
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/adam-maher-2026-07-30.pdf
+        number: "39"
+        name: "Adam Maher"
+        date: 2026-07-30
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/arlo-marynczak-2026-07-08.pdf
+        number: "26"
+        name: "Arlo Marynczak"
+        date: 2026-07-08
+        pages: 3
+      - file: /assets/scouting-reports/tri-city-valleycats/gino-sabatine-2026-06-09.pdf
+        number: "32"
+        name: "Gino Sabatine"
+        date: 2026-06-09
+        pages: 2
+  - slug: trois-rivieres-aigles
+    name: "Trois-Rivières Aigles"
+    featured: false
+    hitters:
+      - file: /assets/scouting-reports/trois-rivieres-aigles/hitters-lineup-scouting-report-2026-09-15.pdf
+        title: "Lineup Scouting Report"
+        date: 2026-09-15
+        pages: 13
+      - file: /assets/scouting-reports/trois-rivieres-aigles/hitters-key-hitters-notes.pdf
+        title: "Key Hitters Notes"
+        date: null
+        pages: 9
+    staff:
+      - file: /assets/scouting-reports/trois-rivieres-aigles/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 8
+    pitchers:
+      - file: /assets/scouting-reports/trois-rivieres-aigles/anthony-escobar-2026-08-18.pdf
+        number: "35"
+        name: "Anthony Escobar"
+        date: 2026-08-18
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/harley-gollert-2026-07-21.pdf
+        number: "2"
+        name: "Harley Gollert"
+        date: 2026-07-21
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/charles-lefebvre-2026-07-21.pdf
+        number: "25"
+        name: "Charles Lefebvre"
+        date: 2026-07-21
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/andrew-simone-2026-08-19.pdf
+        number: "32"
+        name: "Andrew Simone"
+        date: 2026-08-19
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/noe-toribio-2026-07-23.pdf
+        number: "30"
+        name: "Noe Toribio"
+        date: 2026-07-23
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/noe-toribio-2026-08-21.pdf
+        number: "30"
+        name: "Noe Toribio"
+        date: 2026-08-21
+        pages: 3
+      - file: /assets/scouting-reports/trois-rivieres-aigles/fawster-voytko-2026-08-22.pdf
+        number: "16"
+        name: "Fawster Voytko"
+        date: 2026-08-22
+        pages: 3
+  - slug: washington-wild-things
+    name: "Washington Wild Things"
+    featured: false
+    hitters: []
+    staff:
+      - file: /assets/scouting-reports/washington-wild-things/pitching-staff-notes.pdf
+        title: "Bullpen / Pitching Staff Notes"
+        date: null
+        pages: 8
+    pitchers:
+      - file: /assets/scouting-reports/washington-wild-things/kenten-egbert-2026-08-06.pdf
+        number: null
+        name: "Kenten Egbert"
+        date: 2026-08-06
+        pages: 2
+      - file: /assets/scouting-reports/washington-wild-things/kelvin-perez-2026-08-04.pdf
+        number: "33"
+        name: "Kelvin Perez"
+        date: 2026-08-04
+        pages: 3
+      - file: /assets/scouting-reports/washington-wild-things/drew-stegura-2026-08-05.pdf
+        number: "20"
+        name: "Drew Stegura"
+        date: 2026-08-05
+        pages: 3

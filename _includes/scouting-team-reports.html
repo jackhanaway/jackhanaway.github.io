@@ -1,0 +1,41 @@
+{%- comment -%}
+  Lists every report for one team. Usage: {% include scouting-team-reports.html team="ottawa-titans" %}
+{%- endcomment -%}
+{%- assign team = site.data.scouting_reports.teams | where: "slug", include.team | first -%}
+
+{% if team.featured %}
+<div class="notice--warning" markdown="1">
+**★ Featured: 2026 Frontier League Championship Series.** These reports on the Evansville Otters were prepared for the Ottawa Titans ahead of the championship series.
+</div>
+{% endif %}
+
+{% if team.hitters.size > 0 %}
+## Hitters
+
+| Report | Date | Pages |
+|---|---|---|
+{% for r in team.hitters %}| [{{ r.title }}]({{ r.file | relative_url }}){:target="_blank"} | {% if r.date %}{{ r.date | date: "%b %-d, %Y" }}{% else %}2026{% endif %} | {{ r.pages }} |
+{% endfor %}
+{% endif %}
+
+{% if team.staff.size > 0 %}
+## Pitching Staff
+
+| Report | Date | Pages |
+|---|---|---|
+{% for r in team.staff %}| [{{ r.title }}]({{ r.file | relative_url }}){:target="_blank"} | {% if r.date %}{{ r.date | date: "%b %-d, %Y" }}{% else %}2026{% endif %} | {{ r.pages }} |
+{% endfor %}
+{% endif %}
+
+{% if team.pitchers.size > 0 %}
+## Individual Pitcher Reports
+
+Pitchers who were scouted ahead of more than one series have a report for each one, listed by date.
+
+| # | Pitcher | Date | Pages |
+|---|---|---|---|
+{% for r in team.pitchers %}| {% if r.number %}{{ r.number }}{% else %}–{% endif %} | [{{ r.name }}]({{ r.file | relative_url }}){:target="_blank"} | {{ r.date | date: "%b %-d, %Y" }} | {{ r.pages }} |
+{% endfor %}
+{% endif %}
+
+[← All teams](/projects/frontier-league-scouting-reports/){: .btn .btn--primary}
