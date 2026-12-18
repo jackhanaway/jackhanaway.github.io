@@ -22,7 +22,7 @@ During the summer of 2026, I worked as the Data Coordinator for the Down East Bi
 
 ## Featured: 2026 Frontier League Championship: Ottawa Titans vs Evansville Otters
 
-The Ottawa Titans and Evansville Otters met in the 2026 Frontier League Championship Series. I completed scouting reports against Evansville for Ottawa, who won the Frontier League championship by a series score of 3-1. These two pages include my championship series lineup and pitching staff report on the Evansville Otters. 
+The Ottawa Titans and Evansville Otters met in the 2026 Frontier League Championship Series. I completed scouting reports against Evansville for Ottawa, who won the Frontier League championship by a series score of 3-1. This page includes my championship series lineup and pitching staff report on the Evansville Otters. 
 
 {% include scouting-team-grid.html featured=true %}
 
