@@ -34,6 +34,14 @@ feature_row:
     url: /projects/mlb-fastball-shape/
     btn_label: "View Project"
     btn_class: "btn--primary"
+
+  - image_path: /assets/images/scouting-teaser.png
+    alt: "2026 Frontier League Scouting Reports"
+    title: "2026 Frontier League Scouting Reports"
+    excerpt: "A full season of advance scouting reports on 15 Frontier League teams, including the Ottawa Titans and Evansville Otters championship series, organized by team."
+    url: /projects/frontier-league-scouting-reports/
+    btn_label: "View Project"
+    btn_class: "btn--primary"
 ---
 
 {% include feature_row id="intro" type="center" %}
