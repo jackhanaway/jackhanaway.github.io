@@ -423,7 +423,7 @@ teams:
         pages: 2
   - slug: ottawa-titans
     name: "Ottawa Titans"
-    featured: true
+    featured: false
     hitters:
       - file: /assets/scouting-reports/ottawa-titans/hitters-key-hitters-notes-ops-700.pdf
         title: "Key Hitters Notes (OPS > .700)"

@@ -38,7 +38,7 @@ feature_row:
   - image_path: /assets/images/scouting-teaser.png
     alt: "2026 Frontier League Scouting Reports"
     title: "2026 Frontier League Scouting Reports"
-    excerpt: "A full season of advance scouting reports on 15 Frontier League teams, including the Ottawa Titans and Evansville Otters championship series, organized by team."
+    excerpt: "A full season of advance scouting reports on 15 Frontier League teams, including championship series reports on the Evansville Otters, organized by team."
     url: /projects/frontier-league-scouting-reports/
     btn_label: "View Project"
     btn_class: "btn--primary"
